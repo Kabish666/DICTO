@@ -1,0 +1,6 @@
+{
+    "resource_name": "DICTO-DECOY-DOCUMENT",
+    "asset_tag": "DECOY-001",
+    "description": "Simulated confidential project inventory",
+    "notice": "Local training resource. Contains no real secrets."
+}
